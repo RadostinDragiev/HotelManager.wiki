@@ -75,11 +75,7 @@ No request body send.
       "bedTypes": ["string"],
       "pricePerNight": "number",
       "description": "string",
-      "roomStatus": "string",
-      "createdAt": "string",
-      "createdBy": "string",
-      "updatedAt": "string",
-      "updatedBy": "string"
+      "roomStatus": "string"
     }
   ],
   "pageable": {
